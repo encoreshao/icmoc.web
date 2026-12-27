@@ -1,10 +1,10 @@
-# Encore Shao (邵壮)
+# Encore Shao
 
 > Encore Shao is an AI-native builder and engineering leader based in Shanghai, China, building AI-native products, autonomous agent systems, and intelligent workflows. An open source author with a bias for shipping things that actually get used.
 
 This is the personal website of Encore Shao. Long-form writing, in English and Chinese, lives on the blog.
 
-- Name: Encore Shao (Chinese: 邵壮)
+- Name: Encore Shao
 - Role: AI-Native Builder, Engineering Leader; Agentic AI & Personal AGI
 - Location: Shanghai, China
 - Experience: 10+ years shipping software, 5+ open source libraries

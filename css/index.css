@@ -14,7 +14,6 @@
   --front: url("../assets/scene/day-front.webp");
   --stars: none;
   --hero-sky: #17598f;
-  --display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", sans-serif;
   --text: "Hanken Grotesk", "PingFang SC", system-ui, sans-serif;
 }
 
@@ -46,8 +45,8 @@ a { color: var(--link); text-underline-offset: 0.2em; text-decoration-thickness:
 a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid #f2b84b; outline-offset: 3px; border-radius: 4px; }
 
-h2 { font: 900 clamp(1.75rem, 3.4vw, 2.5rem)/1.2 var(--display); }
-h3 { font: 700 1.25rem/1.35 var(--display); }
+h2 { font: 800 clamp(1.75rem, 3.4vw, 2.5rem)/1.15 var(--text); letter-spacing: -0.025em; }
+h3 { font: 700 1.25rem/1.35 var(--text); letter-spacing: -0.012em; }
 
 .wrap { width: min(1180px, 100% - 3rem); margin-inline: auto; }
 .skip { position: absolute; left: -999px; z-index: 2; padding: 0.75rem 1rem; background: #fff; color: #242033; }
@@ -62,7 +61,7 @@ h3 { font: 700 1.25rem/1.35 var(--display); }
 }
 .nav, .hero-inner { position: relative; z-index: 2; }
 .nav { display: flex; align-items: center; gap: 2rem; width: min(1180px, 100% - 3rem); margin-inline: auto; padding-block: 1.5rem; }
-.nav-name { margin-right: auto; font: 700 1.125rem/1 var(--display); }
+.nav-name { margin-right: auto; font: 700 1.125rem/1 var(--text); }
 .nav ul { display: flex; gap: 1.75rem; }
 .nav a { color: #fff; text-decoration: none; }
 .nav a:hover { text-decoration: underline; }
@@ -71,9 +70,8 @@ h3 { font: 700 1.25rem/1.35 var(--display); }
 
 .hero-inner { flex: 1; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 2rem; width: min(1180px, 100% - 3rem); margin-inline: auto; }
 .hero-text { padding-top: clamp(1.5rem, 6vh, 4.5rem); }
-h1 { font: 900 clamp(3rem, 7.4vw, 6rem)/1.02 var(--display); letter-spacing: -0.02em; }
-h1 span { display: block; margin-top: 0.3em; font-size: 0.42em; letter-spacing: 0.08em; }
-.hero-role { margin-top: 1.5rem; font: 700 clamp(1.125rem, 1.9vw, 1.5rem)/1.4 var(--display); }
+h1 { font: 800 clamp(3rem, 7.6vw, 6.25rem)/1 var(--text); letter-spacing: -0.04em; }
+.hero-role { margin-top: 1.5rem; font: 600 clamp(1.125rem, 1.9vw, 1.5rem)/1.4 var(--text); }
 .hero-lede { max-width: 34ch; margin-top: 0.5rem; font-size: 1.125rem; }
 .hero-actions { display: flex; align-items: center; gap: 1.5rem; margin-top: 1.75rem; }
 .button { padding: 0.8rem 1.5rem; border-radius: 99px; background: #fff; color: #17456d; font-weight: 600; text-decoration: none; }
@@ -123,7 +121,7 @@ h1 span { display: block; margin-top: 0.3em; font-size: 0.42em; letter-spacing: 
 .still .hero *, .hero.offscreen * { animation-play-state: paused; }
 
 .hero-404 { min-height: 100svh; }
-.hero-404 h1 { max-width: 12ch; }
+.hero-404 h1 { max-width: 12ch; text-wrap: balance; }
 .hero-404 .layer { animation: none; }
 
 /* Projects */
@@ -139,7 +137,7 @@ h1 span { display: block; margin-top: 0.3em; font-size: 0.42em; letter-spacing: 
 .lead-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; }
 .lead-tabs button { padding: 0.4rem 0.95rem; border: 1px solid var(--link); border-radius: 99px; background: none; color: var(--link); font: inherit; cursor: pointer; }
 .lead-tabs button[aria-pressed="true"] { background: var(--link); color: var(--paper); }
-.lead h3 { font-size: clamp(2rem, 3.6vw, 2.75rem); font-weight: 900; }
+.lead h3 { font-size: clamp(2rem, 3.6vw, 2.75rem); font-weight: 800; letter-spacing: -0.03em; }
 .lead-text p + p { margin-top: 0.75rem; }
 
 /* Long pages scroll inside their frame on hover */

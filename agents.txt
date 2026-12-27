@@ -4,7 +4,7 @@
 # It does not grant or restrict crawl access.
 
 Site: https://icmoc.com
-Owner: Encore Shao (邵壮)
+Owner: Encore Shao
 Contact: encore.shao@gmail.com
 
 ## About the owner

@@ -23,7 +23,7 @@ The bio on https://blog.icmoc.com is the source of truth. When it changes, updat
 - `index.html`: title, description, keywords, Open Graph tags, JSON-LD, hero text, and the About section
 - `llms.txt`, `agents.txt` and `README.md`
 
-Update `lastmod` in `sitemap.xml` when page content changes. Do not add facts that are not on the site or the blog. This site intentionally does not name an employer, even if the blog does.
+Update `lastmod` in `sitemap.xml` when page content changes. Do not add facts that are not on the site or the blog. This site intentionally does not name an employer, even if the blog does, and uses only the name "Encore Shao".
 
 Projects appear in both the project list in `index.html` and `llms.txt`; keep them in step.
 

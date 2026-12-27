@@ -1,6 +1,6 @@
 # ICMOC Web Portfolio
 
-A modern, responsive personal portfolio website for Encore Shao (邵壮), showcasing engineering skills, projects, and contact information.
+A modern, responsive personal portfolio website for Encore Shao, showcasing engineering skills, projects, and contact information.
 
 ## Overview
 
