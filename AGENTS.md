@@ -8,10 +8,10 @@ Personal website of Encore Shao, served at https://icmoc.com. Static HTML and CS
 - `css/index.css`: styles, with day and night themes via `data-theme`; bump `?v=` on its link in `index.html` when it changes
 - `404.html`: error page; shares `css/index.css`
 - `llms.txt`, `agents.txt`, `robots.txt`, `sitemap.xml`: files for crawlers and AI agents
-- `assets/avatar.svg`: source of the illustrated avatar; `assets/avatar.jpg` (800x800), `favicon.ico` and the other icons are rendered from it
+- `assets/portrait.svg`: source of the illustrated portrait. It is also inlined in `index.html` so it can blink and move; change both together. `assets/avatar.jpg` (800x800), `favicon.ico` and the other icons are rendered from it
 - `assets/encore.png`: the original photo, no longer used on the page
-- `assets/work/`: real screenshots of the live products (WebP). Do not use illustrations or stock photos for projects; list projects without a live site as text
-- `assets/hero-day.webp`, `assets/hero-night.webp`: hero landscape per theme; `assets/portrait.svg` is the avatar without its background
+- `assets/work/`: real screenshots of the live products (WebP, 1280 wide; long pages are 3000 tall and scroll inside their frame on hover). Do not use illustrations or stock photos for projects; list projects without a live site as text
+- `assets/scene/`: hero landscape layers for day and night, animated in `css/index.css`. Keep the pause button and the `prefers-reduced-motion` rules working
 - `backup/`: old versions, do not edit
 
 Preview with `python3 -m http.server` from the repository root.

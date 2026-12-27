@@ -8,14 +8,14 @@ This site presents the work, skills, and contact details of Encore Shao, an AI-n
 
 ## Features
 
-- **Hero:** Name, role, and an illustrated portrait in a painted landscape, with day and night versions.
+- **Hero:** Name, role, and an illustrated portrait in an animated painted landscape, with day and night versions.
 - **Projects:** Real screenshots of live products, plus open source libraries and earlier work.
 - **Writing:** Selected articles from the blog.
 - **About and Contact:** Background, focus areas, email and profiles.
 
 ## Technologies Used
 
-- HTML5 and CSS3, with a few lines of JavaScript for the theme switch
+- HTML5 and CSS3, with a small amount of plain JavaScript
 
 ## How to Use
 

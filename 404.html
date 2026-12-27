@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&family=Zen+Maru+Gothic:wght@700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/index.css?v=3">
+  <link rel="stylesheet" href="/css/index.css?v=4">
   <script>
     (function () {
       var saved = localStorage.getItem('theme');
@@ -22,14 +22,20 @@
 </head>
 <body>
   <main class="hero hero-404">
-    <div class="wrap hero-text">
+    <div class="scene" aria-hidden="true">
+      <div class="layer stars"></div>
+      <div class="layer clouds-small"></div>
+      <div class="layer clouds-big"></div>
+      <div class="layer land"></div>
+    </div>
+    <div class="hero-inner"><div class="hero-text">
       <h1>This page isn't here</h1>
       <p class="hero-lede">The link may be old or mistyped. Everything on this site is on the home page.</p>
       <p class="hero-actions">
         <a class="button" href="/">Go to the home page</a>
         <a class="hero-link" href="https://blog.icmoc.com/en/">Read the blog</a>
       </p>
-    </div>
+    </div></div>
   </main>
 </body>
 </html>

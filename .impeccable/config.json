@@ -20,6 +20,60 @@
         ],
         "createdAt": "2026-12-27T12:47:05.776Z",
         "reason": "Claude measured in Chrome: list rows have 15px top inset, Writing band 64-96px; detector misses padding-block and the .wrap inset"
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-27T12:57:55.275Z",
+        "reason": "User asked for an animated hero background; this is drifting cloud scenery with no content, pausable on the home page and still on the 404 page"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-27T12:57:55.291Z",
+        "reason": "Claude judged: the only glow is the fireflies in the night scene, part of the animated background the user asked for"
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "404.html"
+        ],
+        "createdAt": "2026-12-27T12:57:55.306Z",
+        "reason": "User asked for an animated hero background; this is drifting cloud scenery with no content, pausable on the home page and still on the 404 page"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "404.html"
+        ],
+        "createdAt": "2026-12-27T12:57:55.321Z",
+        "reason": "Claude judged: the only glow is the fireflies in the night scene, part of the animated background the user asked for"
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "css/index.css"
+        ],
+        "createdAt": "2026-12-27T12:57:55.337Z",
+        "reason": "User asked for an animated hero background; this is drifting cloud scenery with no content, pausable on the home page and still on the 404 page"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "css/index.css"
+        ],
+        "createdAt": "2026-12-27T12:57:55.355Z",
+        "reason": "Claude judged: the only glow is the fireflies in the night scene, part of the animated background the user asked for"
       }
     ]
   }
