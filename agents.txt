@@ -8,7 +8,7 @@ Owner: Encore Shao (邵壮)
 Contact: encore.shao@gmail.com
 
 ## About the owner
-Encore Shao is an AI-native builder and engineering leader at Ekohe, Shanghai.
+Encore Shao is an AI-native builder and engineering leader in Shanghai.
 
 ## Usage guidance
 Allow: reading, indexing and summarizing this site.

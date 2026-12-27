@@ -1,12 +1,11 @@
 # Encore Shao (邵壮)
 
-> Encore Shao is an AI-native builder and engineering leader based in Shanghai, China, building AI-native products, autonomous agent systems, and intelligent workflows. At Ekohe since 2011, and an open source author with a bias for shipping things that actually get used.
+> Encore Shao is an AI-native builder and engineering leader based in Shanghai, China, building AI-native products, autonomous agent systems, and intelligent workflows. An open source author with a bias for shipping things that actually get used.
 
 This is the personal website of Encore Shao. Long-form writing, in English and Chinese, lives on the blog.
 
 - Name: Encore Shao (Chinese: 邵壮)
 - Role: AI-Native Builder, Engineering Leader; Agentic AI & Personal AGI
-- Company: Ekohe, since 2011
 - Location: Shanghai, China
 - Experience: 10+ years shipping software, 5+ open source libraries
 - Focus: agentic AI and multi-agent systems; personal AI and persistent memory; AI engineering and developer productivity; MCP and AI infrastructure; enterprise AI automation
@@ -16,14 +15,17 @@ This is the personal website of Encore Shao. Long-form writing, in English and C
 
 ## Projects
 
-- [RanBOT](https://www.ranbot.online/): multi-agent automation platform; define workflows in natural language and let agents handle execution
+- [LoopX](https://loopx.ranbot.online/): scheduled AI loops on your Mac that work through issues, email and meetings, then hand over the result for approval
+- [RanBOT](https://ranbot.online/): multi-agent automation platform; define workflows in natural language and let agents handle execution
 - [bamboohr-mcp](https://github.com/encoreshao/bamboohr-mcp): MCP server in TypeScript that lets any LLM query BambooHR data in natural language
 - [Bookmark Dashboard](https://github.com/encoreshao/bookmark-dashboard): Chrome extension that replaces the new tab with an AI-powered bookmark manager ([website](https://bookmark.linktr.cn/))
 - [china_regions](https://github.com/encoreshao/china_regions): Rails engine with province, city and district models pre-loaded with official Chinese region data
 - [GitHub Trending](https://github.ranbot.online/): discover popular GitHub repositories
-- [DataGraph](https://data-graph.ranbot.online/): AI-powered data visualization
+- [DataGraph](https://data-graph.ranbot.online/): upload a CSV or Excel file and chat with AI to generate charts
 - [Excalidraw Recording Studio](https://video.ranbot.online/): whiteboard that records, transcribes and exports walkthroughs
-- [AI RSS Reader](https://rss.ranbot.online/): RSS feed reader
+- [AI RSS Reader](https://rss.ranbot.online/): RSS reader with AI summaries and a daily digest
+- [RanBOTer](https://viewer.ranbot.online/): browser extension that summarizes pages and answers questions about them
+- [Agent Skills](https://skills.ranbot.online/): curated collection of open source skills for AI agents
 
 ## Writing
 
@@ -38,7 +40,6 @@ This is the personal website of Encore Shao. Long-form writing, in English and C
 
 - [GitHub](https://github.com/encoreshao)
 - [LinkedIn](https://www.linkedin.com/in/encoreshao/)
-- [Ekohe](https://ekohe.com/encore)
 - [Twitter / X](https://twitter.com/encoreshao)
 
 ## Optional

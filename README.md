@@ -4,7 +4,7 @@ A modern, responsive personal portfolio website for Encore Shao (邵壮), showca
 
 ## Overview
 
-This site presents the work, skills, and contact details of Encore Shao, an AI-native builder and engineering leader based in Shanghai, China, at Ekohe since 2011. It is designed as a single-page web portfolio with smooth navigation and a clean, professional look.
+This site presents the work, skills, and contact details of Encore Shao, an AI-native builder and engineering leader based in Shanghai, China. It is designed as a single-page web portfolio with smooth navigation and a clean, professional look.
 
 ## Features
 
@@ -30,7 +30,6 @@ Open `index.html` in your browser to view the portfolio. No build step or server
 - [GitHub](https://github.com/encoreshao)
 - [LinkedIn](https://www.linkedin.com/in/encoreshao/)
 - [Twitter](https://twitter.com/encoreshao)
-- [Ekohe](https://ekohe.com/encore)
 
 ---
 
