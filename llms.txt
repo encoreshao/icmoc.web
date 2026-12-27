@@ -1,0 +1,46 @@
+# Encore Shao (邵壮)
+
+> Encore Shao is an AI-native builder and engineering leader based in Shanghai, China, building AI-native products, autonomous agent systems, and intelligent workflows. At Ekohe since 2011, and an open source author with a bias for shipping things that actually get used.
+
+This is the personal website of Encore Shao. Long-form writing, in English and Chinese, lives on the blog.
+
+- Name: Encore Shao (Chinese: 邵壮)
+- Role: AI-Native Builder, Engineering Leader; Agentic AI & Personal AGI
+- Company: Ekohe, since 2011
+- Location: Shanghai, China
+- Experience: 10+ years shipping software, 5+ open source libraries
+- Focus: agentic AI and multi-agent systems; personal AI and persistent memory; AI engineering and developer productivity; MCP and AI infrastructure; enterprise AI automation
+- Engineering: Ruby on Rails, Python, PostgreSQL, Redis, Sidekiq, REST APIs
+- Data: data pipelines, data quality, ETL, analytics
+- Contact: encore.shao@gmail.com
+
+## Projects
+
+- [RanBOT](https://www.ranbot.online/): multi-agent automation platform; define workflows in natural language and let agents handle execution
+- [bamboohr-mcp](https://github.com/encoreshao/bamboohr-mcp): MCP server in TypeScript that lets any LLM query BambooHR data in natural language
+- [Bookmark Dashboard](https://github.com/encoreshao/bookmark-dashboard): Chrome extension that replaces the new tab with an AI-powered bookmark manager ([website](https://bookmark.linktr.cn/))
+- [china_regions](https://github.com/encoreshao/china_regions): Rails engine with province, city and district models pre-loaded with official Chinese region data
+- [GitHub Trending](https://github.ranbot.online/): discover popular GitHub repositories
+- [DataGraph](https://data-graph.ranbot.online/): AI-powered data visualization
+- [Excalidraw Recording Studio](https://video.ranbot.online/): whiteboard that records, transcribes and exports walkthroughs
+- [AI RSS Reader](https://rss.ranbot.online/): RSS feed reader
+
+## Writing
+
+- [Blog](https://blog.icmoc.com/en/): agentic AI, Rails and Ruby engineering, open source, and lessons from production software
+- [中文博客](https://blog.icmoc.com/zh/): Chinese edition of the blog
+- [Blog llms.txt](https://blog.icmoc.com/llms.txt): index of every article with summaries
+- [Building a Personal AI Operating System](https://blog.icmoc.com/en/18-personal-ai-os)
+- [LoopX: A Quiet Teammate on My Mac That Works the Queue](https://blog.icmoc.com/en/16-loop-x-engineering)
+- [Agentic AI in Production: What I Learned Building RanBOT](https://blog.icmoc.com/en/04-agentic-ai-ranbot)
+
+## Profiles
+
+- [GitHub](https://github.com/encoreshao)
+- [LinkedIn](https://www.linkedin.com/in/encoreshao/)
+- [Ekohe](https://ekohe.com/encore)
+- [Twitter / X](https://twitter.com/encoreshao)
+
+## Optional
+
+- [Full text of every blog article](https://blog.icmoc.com/llms-full.txt)

@@ -1,0 +1,6 @@
+# Search engines, AI crawlers and agents are welcome.
+# See /llms.txt for a curated overview and /agents.txt for usage guidance.
+User-agent: *
+Allow: /
+
+Sitemap: https://icmoc.com/sitemap.xml
