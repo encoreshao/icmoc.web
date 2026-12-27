@@ -17,9 +17,7 @@ This is the personal website of Encore Shao. Long-form writing, in English and C
 
 - [LoopX](https://loopx.ranbot.online/): scheduled AI loops on your Mac that work through issues, email and meetings, then hand over the result for approval
 - [RanBOT](https://ranbot.online/): multi-agent automation platform; define workflows in natural language and let agents handle execution
-- [bamboohr-mcp](https://github.com/encoreshao/bamboohr-mcp): MCP server in TypeScript that lets any LLM query BambooHR data in natural language
 - [Bookmark Dashboard](https://github.com/encoreshao/bookmark-dashboard): Chrome extension that replaces the new tab with an AI-powered bookmark manager ([website](https://bookmark.linktr.cn/))
-- [china_regions](https://github.com/encoreshao/china_regions): Rails engine with province, city and district models pre-loaded with official Chinese region data
 - [GitHub Trending](https://github.ranbot.online/): discover popular GitHub repositories
 - [DataGraph](https://data-graph.ranbot.online/): upload a CSV or Excel file and chat with AI to generate charts
 - [Excalidraw Recording Studio](https://video.ranbot.online/): whiteboard that records, transcribes and exports walkthroughs
@@ -27,17 +25,35 @@ This is the personal website of Encore Shao. Long-form writing, in English and C
 - [RanBOTer](https://viewer.ranbot.online/): browser extension that summarizes pages and answers questions about them
 - [Agent Skills](https://skills.ranbot.online/): curated collection of open source skills for AI agents
 
+## Open source libraries
+
+- [bamboohr-mcp](https://github.com/encoreshao/bamboohr-mcp): MCP server in TypeScript that lets any LLM query BambooHR data in natural language
+- [china_regions](https://github.com/encoreshao/china_regions): Rails engine with province, city and district models pre-loaded with official Chinese region data
+- [encore-skills](https://github.com/encoreshao/encore-skills): workflow skills for GitLab teams, shared across Claude Code, Cursor and Codex
+- [crunchbase-ruby-library](https://github.com/encoreshao/crunchbase-ruby-library): Ruby client for the Crunchbase API
+
+## Client and earlier work
+
+- [TrendShop](https://blog.icmoc.com/en/06-trendshop): AI-powered social fashion discovery and shopping platform
+- [WorkflowPro](https://blog.icmoc.com/en/08-workflowpro): office automation with integrated HR and approval workflows
+- Enterprise Resource Hub: ERP with project and contract management
+- Enterprise Solutions: custom web applications for elevator industry clients
+- API Integration Hub: social data collection and analysis platform
+
 ## Writing
 
 - [Blog](https://blog.icmoc.com/en/): agentic AI, Rails and Ruby engineering, open source, and lessons from production software
 - [中文博客](https://blog.icmoc.com/zh/): Chinese edition of the blog
 - [Blog llms.txt](https://blog.icmoc.com/llms.txt): index of every article with summaries
 - [Building a Personal AI Operating System](https://blog.icmoc.com/en/18-personal-ai-os)
+- [91 AI Tools, One Question: What Should I Try First?](https://blog.icmoc.com/en/17-ai-tools-directory)
 - [LoopX: A Quiet Teammate on My Mac That Works the Queue](https://blog.icmoc.com/en/16-loop-x-engineering)
+- [encore-skills: Stop Re-Teaching Your AI](https://blog.icmoc.com/en/13-encore-skills-gitlab-loop)
 - [Agentic AI in Production: What I Learned Building RanBOT](https://blog.icmoc.com/en/04-agentic-ai-ranbot)
 
 ## Profiles
 
+- [Website](https://icmoc.com)
 - [GitHub](https://github.com/encoreshao)
 - [LinkedIn](https://www.linkedin.com/in/encoreshao/)
 - [Twitter / X](https://twitter.com/encoreshao)

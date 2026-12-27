@@ -1,32 +1,63 @@
-# ICMOC Web Portfolio
+# icmoc.com
 
-A modern, responsive personal portfolio website for Encore Shao, showcasing engineering skills, projects, and contact information.
+The personal website of Encore Shao, an AI-native builder and engineering leader based in Shanghai, China.
 
-## Overview
+**Live site:** https://icmoc.com
 
-This site presents the work, skills, and contact details of Encore Shao, an AI-native builder and engineering leader based in Shanghai, China. It is designed as a single-page web portfolio with smooth navigation and a clean, professional look.
+Encore builds AI-native products, autonomous agent systems, and intelligent workflows, and is an open source author with a bias for shipping things that actually get used.
 
-## Features
+## What's on the site
 
-- **Hero:** Name, role, and an illustrated portrait in an animated painted landscape, with day and night versions.
-- **Projects:** Real screenshots of live products, plus open source libraries and earlier work.
-- **Writing:** Selected articles from the blog.
-- **About and Contact:** Background, focus areas, email and profiles.
+- **Hero:** an illustrated portrait in an animated landscape, with day and night versions and a button to pause the motion
+- **Projects:** screenshots of live products, with links to their websites, source code and articles
+- **Open source libraries** and **client and earlier work**
+- **Writing:** selected articles from the [blog](https://blog.icmoc.com/en/)
+- **About** and **Contact**
 
-## Technologies Used
+## Featured projects
 
-- HTML5 and CSS3, with a small amount of plain JavaScript
+| Project | What it does |
+| --- | --- |
+| [LoopX](https://loopx.ranbot.online/) | Mac app that runs scheduled AI loops over issues, email and meetings, then hands you the result to approve |
+| [RanBOT](https://ranbot.online/) | Multi-agent automation platform driven by plain-language workflows |
+| [GitHub Trending](https://github.ranbot.online/) | Shows which repositories are rising on GitHub |
+| [Bookmark Dashboard](https://bookmark.linktr.cn/) | Chrome extension that turns the new tab into an AI-powered bookmark manager |
+| [RanBOTer](https://viewer.ranbot.online/) | Browser extension that summarizes pages and answers questions about them |
+| [Excalidraw Recording Studio](https://video.ranbot.online/) | Whiteboard that records, transcribes and exports walkthroughs |
+| [Agent Skills](https://skills.ranbot.online/) | Searchable collection of open source skills for AI agents |
+| [DataGraph](https://data-graph.ranbot.online/) | Turns CSV and Excel files into charts by chatting with AI |
+| [AI RSS Reader](https://rss.ranbot.online/) | RSS reader with AI summaries and a daily digest |
 
-## How to Use
+## Running it locally
 
-Open `index.html` in your browser to view the portfolio. No build step or server is required.
+The site is static HTML, CSS and a little plain JavaScript. There is nothing to install or build.
+
+```sh
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000.
+
+## Project structure
+
+| Path | Contents |
+| --- | --- |
+| `index.html` | The whole site, including metadata and structured data |
+| `404.html` | Error page |
+| `css/index.css` | Styles, with day and night themes |
+| `assets/` | Portrait, icons, landscape layers and project screenshots |
+| `llms.txt`, `agents.txt`, `robots.txt`, `sitemap.xml` | Files for search engines and AI agents |
+| `AGENTS.md` | Guidance for coding agents working in this repository |
+| `rails/` | A standalone page about a Rails login system |
+| `backup/` | Earlier versions of the site |
 
 ## Contact
+
 - Email: encore.shao[at]gmail.com
-- [Encore's Blog](https://blog.icmoc.com)
+- [Blog](https://blog.icmoc.com)
 - [GitHub](https://github.com/encoreshao)
 - [LinkedIn](https://www.linkedin.com/in/encoreshao/)
-- [Twitter](https://twitter.com/encoreshao)
+- [Twitter / X](https://twitter.com/encoreshao)
 
 ---
 

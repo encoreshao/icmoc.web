@@ -24,7 +24,7 @@ The bio on https://blog.icmoc.com is the source of truth. When it changes, updat
 
 Update `lastmod` in `sitemap.xml` when page content changes. Do not add facts that are not on the site or the blog. This site intentionally does not name an employer, even if the blog does, and uses only the name "Encore Shao".
 
-Projects appear in both the project list in `index.html` and `llms.txt`; keep them in step.
+Projects appear in `index.html`, `llms.txt` and `README.md`; keep them in step. `README.md` is also published on the server.
 
 ## Deploying
 
