@@ -8,17 +8,14 @@ This site presents the work, skills, and contact details of Encore Shao, an AI-n
 
 ## Features
 
-- **Hero Section:** Name, title, and a brief introduction.
-- **About:** Bio, location, and contact options.
-- **Skills:** Proficiency in Ruby on Rails, Java, Python, iOS, SQL, and Chrome Extension development, with visual skill bars.
-- **Projects:** Highlights of enterprise solutions, API integration, AI-powered platforms, productivity tools, and more.
-- **Contact:** Social links and direct contact information.
-- **Responsive Design:** Works well on desktop and mobile devices.
+- **Hero:** Name, role, and an illustrated portrait in a painted landscape, with day and night versions.
+- **Projects:** Real screenshots of live products, plus open source libraries and earlier work.
+- **Writing:** Selected articles from the blog.
+- **About and Contact:** Background, focus areas, email and profiles.
 
 ## Technologies Used
 
-- HTML5, CSS3 (with Animate.css and Font Awesome)
-- JavaScript (particles.js for visual effects)
+- HTML5 and CSS3, with a few lines of JavaScript for the theme switch
 
 ## How to Use
 
@@ -33,4 +30,4 @@ Open `index.html` in your browser to view the portfolio. No build step or server
 
 ---
 
-© 2025 Encore Shao. All rights reserved.
+© 2026 Encore Shao. All rights reserved.

@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-27T12:47:05.758Z",
+        "reason": "Claude measured in Chrome at 390px and 1280px: smallest rendered text is 15px; detector misreads clamp()/em sizes"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-27T12:47:05.776Z",
+        "reason": "Claude measured in Chrome: list rows have 15px top inset, Writing band 64-96px; detector misses padding-block and the .wrap inset"
+      }
+    ]
+  }
+}

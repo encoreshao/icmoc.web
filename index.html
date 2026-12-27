@@ -83,627 +83,202 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Work+Sans:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" media="all" href="./css/index.css?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&family=Zen+Maru+Gothic:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" media="all" href="./css/index.css?v=3">
 
-  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js" defer></script>
+  <script>
+    (function () {
+      var saved = localStorage.getItem('theme');
+      var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    })();
+  </script>
 </head>
 
 <body>
+  <a class="skip" href="#work">Skip to projects</a>
 
-  <!-- ─── Nav ──────────────────────────────────────── -->
-  <header class="nav-wrap" id="navWrap">
-    <nav class="main-nav">
-      <a href="#home" class="nav-logo">Encore<span class="nav-logo-accent"> Shao</span></a>
-      <ul class="nav-list">
-        <li class="active"><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#what-i-do">Skills</a></li>
+  <header class="hero" id="home">
+    <nav class="nav" aria-label="Main">
+      <a class="nav-name" href="#home">Encore Shao</a>
+      <ul>
         <li><a href="#work">Projects</a></li>
+        <li><a href="#writing">Writing</a></li>
+        <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <a href="mailto:encore.shao@gmail.com" class="nav-cta">Contact Me</a>
-      <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode">
-        <i class="fa-solid fa-moon"></i>
-      </button>
-      <button class="mobile-nav-toggle" aria-label="Open menu" aria-expanded="false">
-        <i class="fa-solid fa-bars"></i>
-      </button>
+      <button id="themeToggle" type="button">Night</button>
     </nav>
+
+    <div class="hero-inner">
+      <div class="hero-text">
+        <h1>Encore Shao <span lang="zh">邵壮</span></h1>
+        <p class="hero-role">AI-native builder and engineering leader in Shanghai</p>
+        <p class="hero-lede">I build AI-native products, autonomous agent systems, and intelligent workflows.</p>
+        <p class="hero-actions">
+          <a class="button" href="#work">See my projects</a>
+          <a class="hero-link" href="mailto:encore.shao@gmail.com">Email me</a>
+        </p>
+      </div>
+      <img class="hero-portrait" src="./assets/portrait.svg" alt="Illustrated portrait of Encore Shao, smiling in a blue patterned shirt" width="360" height="364">
+    </div>
   </header>
 
-  <!-- ─── Mobile Nav ────────────────────────────────── -->
-  <div class="mobile-nav" id="mobileNav" role="dialog" aria-modal="true">
-    <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close">
-      <i class="fa-solid fa-xmark"></i>
-    </button>
-    <ul class="mobile-nav-list">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#what-i-do">Skills</a></li>
-      <li><a href="#work">Projects</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-
   <main>
-    <!-- ─── Hero ──────────────────────────────────────── -->
-    <section class="hero" id="home">
-      <div id="particles-js"></div>
-
-      <!-- Aurora blobs -->
-      <div class="aurora" aria-hidden="true">
-        <div class="aurora-blob aurora-blob-1"></div>
-        <div class="aurora-blob aurora-blob-2"></div>
-        <div class="aurora-blob aurora-blob-3"></div>
-      </div>
-
-      <!-- Giant decorative text -->
-      <div class="hero-deco" aria-hidden="true">ENCORE</div>
-
-      <div class="hero-content">
-        <div class="hero-avatar-wrap">
-          <div class="hero-avatar-ring"></div>
-          <img class="hero-avatar" src="./assets/avatar.jpg" alt="Encore Shao" />
-        </div>
-        <div class="hero-badge"><i class="fa-solid fa-circle-nodes"></i> Open to Collaboration</div>
-        <h1 class="hero-title">Encore Shao</h1>
-        <h2 class="hero-subtitle">
-          <span id="typed-role">AI-Native Builder</span><span class="type-cursor" aria-hidden="true">|</span>
-        </h2>
-        <p class="hero-desc">
-          I build <strong>AI-native products</strong>, <strong>autonomous agent systems</strong>, and intelligent workflows.<br />
-          Based in Shanghai · Available worldwide.
-        </p>
-        <div class="hero-cta">
-          <a href="#work" class="btn btn-glow">
-            <i class="fa-solid fa-arrow-right"></i> View Projects
-          </a>
-          <a href="#contact" class="btn btn-ghost-white">
-            <i class="fa-solid fa-envelope"></i> Get in Touch
-          </a>
-        </div>
-
-        <div class="hero-stack" aria-label="Core technologies">
-          <span class="hero-stack-tag">Ruby on Rails</span>
-          <span class="hero-stack-tag">Agentic AI</span>
-          <span class="hero-stack-tag">MCP</span>
-          <span class="hero-stack-tag">iOS</span>
-          <span class="hero-stack-tag">Python</span>
-          <span class="hero-stack-tag">React</span>
-        </div>
-      </div>
-
-      <a href="#about" class="hero-scroll" aria-label="Scroll down">
-        <i class="fa-solid fa-chevron-down"></i>
-      </a>
-    </section>
-
-    <!-- ─── About ─────────────────────────────────────── -->
-    <section class="card-section reveal" id="about">
-      <div class="about-grid">
-        <div class="about-img-col">
-          <div class="about-img-frame">
-            <img src="./assets/avatar.jpg" alt="Encore Shao" />
-            <div class="about-img-glow" aria-hidden="true"></div>
-          </div>
-        </div>
-        <div class="about-text-col">
-          <p class="section-eyebrow">Who I am</p>
-          <h2 class="section-title">About Me</h2>
-          <h3 class="about-name">Encore Shao <span class="about-name-zh">邵壮</span></h3>
-          <p class="about-meta">
-            <i class="fa-solid fa-location-dot"></i> Shanghai, China
-            &nbsp;&middot;&nbsp;
-            <span class="tag-accent">AI-Native Builder &amp; Engineering Leader</span>
-          </p>
-          <p class="about-bio">
-            I build AI-native products, autonomous agent systems, and intelligent workflows. I'm an open source author with a bias for shipping things that actually get used.
-          </p>
-          <p class="about-bio">
-            My focus is agentic AI and multi-agent systems, personal AI with persistent memory, AI engineering and developer productivity, MCP and AI infrastructure, and enterprise AI automation, built on years of Ruby on Rails, Python, PostgreSQL, and data pipeline work.
-          </p>
-          <p class="about-bio">
-            Looking to collaborate? <a href="mailto:encore.shao@gmail.com">encore.shao@gmail.com</a>
-          </p>
-          <div class="about-stats">
-            <div class="stat-item">
-              <span class="stat-num">10<span class="stat-plus">+</span></span>
-              <span class="stat-label">Years Shipping</span>
-            </div>
-            <div class="stat-divider"></div>
-            <div class="stat-item">
-              <span class="stat-num">20<span class="stat-plus">+</span></span>
-              <span class="stat-label">Projects Shipped</span>
-            </div>
-            <div class="stat-divider"></div>
-            <div class="stat-item">
-              <span class="stat-num">5<span class="stat-plus">+</span></span>
-              <span class="stat-label">Open Source Libs</span>
-            </div>
-          </div>
-          <div class="about-btns">
-            <a href="mailto:encore.shao@gmail.com" class="btn btn-primary">Contact Me</a>
-            <a href="https://blog.icmoc.com" class="btn btn-ghost" target="_blank" rel="noopener">My Blog</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ─── Skills ────────────────────────────────────── -->
-    <section class="card-section reveal" id="what-i-do">
-      <p class="section-eyebrow">What I work with</p>
-      <h2 class="section-title">Skills &amp; Expertise</h2>
-
-      <!-- Highlight cards -->
-      <div class="skill-highlights">
-        <div class="shc shc-blue">
-          <div class="shc-icon"><i class="fa-solid fa-server"></i></div>
-          <h3>Backend</h3>
-          <p>Ruby on Rails · Python · Java · PostgreSQL · Redis · Sidekiq · REST &amp; GraphQL APIs · Data Pipelines</p>
-        </div>
-        <div class="shc shc-purple">
-          <div class="shc-icon"><i class="fa-solid fa-brain"></i></div>
-          <h3>AI &amp; Automation</h3>
-          <p>Agentic AI · Multi-Agent Systems · Persistent Memory · MCP &amp; AI Infrastructure · Enterprise Automation</p>
-        </div>
-        <div class="shc shc-cyan">
-          <div class="shc-icon"><i class="fa-solid fa-mobile-screen"></i></div>
-          <h3>Client-Side</h3>
-          <p>iOS Development · Chrome Extensions · Web Performance</p>
-        </div>
-      </div>
-
-      <!-- Skill bars -->
-      <div class="skills-bars-wrap">
-        <div class="skill-bar-row">
-          <span class="skill-label">Ruby on Rails</span>
-          <div class="progress"><div class="progress-bar" data-width="95%"></div></div>
-          <span class="skill-percent">95%</span>
-        </div>
-        <div class="skill-bar-row">
-          <span class="skill-label">Java</span>
-          <div class="progress"><div class="progress-bar" data-width="90%"></div></div>
-          <span class="skill-percent">90%</span>
-        </div>
-        <div class="skill-bar-row">
-          <span class="skill-label">Chrome Extension</span>
-          <div class="progress"><div class="progress-bar" data-width="90%"></div></div>
-          <span class="skill-percent">90%</span>
-        </div>
-        <div class="skill-bar-row">
-          <span class="skill-label">SQL</span>
-          <div class="progress"><div class="progress-bar" data-width="80%"></div></div>
-          <span class="skill-percent">80%</span>
-        </div>
-        <div class="skill-bar-row">
-          <span class="skill-label">iOS</span>
-          <div class="progress"><div class="progress-bar" data-width="70%"></div></div>
-          <span class="skill-percent">70%</span>
-        </div>
-        <div class="skill-bar-row">
-          <span class="skill-label">Agentic AI</span>
-          <div class="progress"><div class="progress-bar" data-width="60%"></div></div>
-          <span class="skill-percent">60%</span>
-        </div>
-        <div class="skill-bar-row">
-          <span class="skill-label">Python</span>
-          <div class="progress"><div class="progress-bar" data-width="50%"></div></div>
-          <span class="skill-percent">50%</span>
-        </div>
-      </div>
-
-      <div class="skills-callout">
-        <div class="callout-icon" aria-hidden="true"><i class="fa-solid fa-layer-group"></i></div>
-        <div>
-          <h3>Building anything from scratch</h3>
-          <p>Database-driven apps to lightweight tools — every project is fast, accessible, and built to scale.</p>
-        </div>
-        <a href="https://icmoc.com" class="btn btn-primary" target="_blank" rel="noopener">Skills Tracker</a>
-      </div>
-    </section>
-
-    <!-- ─── Projects ──────────────────────────────────── -->
-    <section class="card-section reveal" id="work">
-      <p class="section-eyebrow">What I've built</p>
-      <h2 class="section-title">Projects</h2>
-
-      <div class="projects-grid">
-
-        <a class="project-card pc-featured" href="https://loopx.ranbot.online/" target="_blank" rel="noopener" style="--pc-accent: #3B82F6">
-          <div class="pc-img">
-            <img src="./assets/projects/loopx.svg" alt="LoopX" width="800" height="760" loading="lazy" />
-            <span class="pc-num">01</span>
-            <div class="pc-overlay">
-              <span class="pc-cta">Visit <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </div>
-          </div>
-          <div class="pc-body">
-            <span class="pc-tag">AI Agents</span>
+    <section class="wrap" id="work">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project project-lead">
+          <a href="https://loopx.ranbot.online/" target="_blank" rel="noopener">
+            <img src="./assets/work/loopx.webp" alt="Screenshot of LoopX" width="1600" height="1005" loading="lazy">
             <h3>LoopX</h3>
-            <p>Scheduled AI loops on your Mac that work through issues, email and meetings, then hand you the result to approve</p>
-            <span class="pc-link">loopx.ranbot.online</span>
-          </div>
-        </a>
-
-        <div class="project-card" style="--pc-accent: #22D3EE">
-          <div class="pc-img">
-            <img src="./assets/projects/enterprise-solutions.svg" alt="Enterprise Solutions" width="800" height="500" loading="lazy" />
-            <span class="pc-num">02</span>
-          </div>
-          <div class="pc-body">
-            <span class="pc-tag">Rails</span>
-            <h3>Enterprise Solutions</h3>
-            <p>Custom web applications for elevator industry clients</p>
-          </div>
-        </div>
-
-        <div class="project-card" style="--pc-accent: #F59E0B">
-          <div class="pc-img">
-            <img src="./assets/projects/api-hub.svg" alt="API Integration Hub" width="800" height="500" loading="lazy" />
-            <span class="pc-num">03</span>
-          </div>
-          <div class="pc-body">
-            <span class="pc-tag">API</span>
-            <h3>API Integration Hub</h3>
-            <p>Advanced social data collection and analysis platform</p>
-          </div>
-        </div>
-
-        <div class="project-card" style="--pc-accent: #EC4899">
-          <div class="pc-img">
-            <img src="./assets/projects/trendshop.svg" alt="TrendShop" width="800" height="500" loading="lazy" />
-            <span class="pc-num">04</span>
-          </div>
-          <div class="pc-body">
-            <span class="pc-tag">AI</span>
-            <h3>TrendShop</h3>
-            <p>AI-powered social fashion discovery and shopping platform</p>
-          </div>
-        </div>
-
-        <div class="project-card" style="--pc-accent: #10B981">
-          <div class="pc-img">
-            <img src="./assets/projects/workflowpro.svg" alt="WorkflowPro" width="800" height="500" loading="lazy" />
-            <span class="pc-num">05</span>
-          </div>
-          <div class="pc-body">
-            <span class="pc-tag">OA</span>
-            <h3>WorkflowPro</h3>
-            <p>Office automation system with integrated HR and workflow tools</p>
-          </div>
-        </div>
-
-        <div class="project-card" style="--pc-accent: #6366F1">
-          <div class="pc-img">
-            <img src="./assets/projects/erp.svg" alt="Enterprise Resource Hub" width="800" height="500" loading="lazy" />
-            <span class="pc-num">06</span>
-          </div>
-          <div class="pc-body">
-            <span class="pc-tag">ERP</span>
-            <h3>Enterprise Resource Hub</h3>
-            <p>Full-featured ERP with project and contract management</p>
-          </div>
-        </div>
-
-        <a class="project-card pc-featured" href="https://ranbot.online/" target="_blank" rel="noopener" style="--pc-accent: #A855F7">
-          <div class="pc-img">
-            <img src="./assets/projects/ranbot.svg" alt="RanBOT" width="800" height="760" loading="lazy" />
-            <span class="pc-num">07</span>
-            <div class="pc-overlay">
-              <span class="pc-cta">Visit <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </div>
-          </div>
-          <div class="pc-body">
-            <span class="pc-tag">AI Agents</span>
+          </a>
+          <p>Scheduled AI loops on your Mac that work through issues, email and meetings, then hand you the result to approve. Nothing ships without you.</p>
+        </article>
+        <article class="project project-half">
+          <a href="https://ranbot.online/" target="_blank" rel="noopener">
+            <img src="./assets/work/ranbot.webp" alt="Screenshot of RanBOT" width="1280" height="800" loading="lazy">
             <h3>RanBOT</h3>
-            <p>Multi-agent automation platform: define workflows in natural language and let agents handle execution</p>
-            <span class="pc-link">ranbot.online</span>
-          </div>
-        </a>
-
-        <a class="project-card" href="https://data-graph.ranbot.online/" target="_blank" rel="noopener" style="--pc-accent: #3B82F6">
-          <div class="pc-img">
-            <img src="./assets/projects/data-graph.svg" alt="DataGraph" width="800" height="500" loading="lazy" />
-            <span class="pc-num">08</span>
-            <div class="pc-overlay">
-              <span class="pc-cta">Visit <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </div>
-          </div>
-          <div class="pc-body">
-            <span class="pc-tag">Data</span>
-            <h3>DataGraph</h3>
-            <p>Upload a CSV or Excel file and chat with AI to generate charts</p>
-            <span class="pc-link">data-graph.ranbot.online</span>
-          </div>
-        </a>
-
-        <a class="project-card" href="https://github.ranbot.online/" target="_blank" rel="noopener" style="--pc-accent: #8B5CF6">
-          <div class="pc-img">
-            <img src="./assets/projects/github-trending.svg" alt="GitHub Trending" width="800" height="500" loading="lazy" />
-            <span class="pc-num">09</span>
-            <div class="pc-overlay">
-              <span class="pc-cta">Visit <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </div>
-          </div>
-          <div class="pc-body">
-            <span class="pc-tag">Dev Tool</span>
+          </a>
+          <p>Multi-agent automation platform. Define workflows in natural language and let agents handle the execution.</p>
+        </article>
+        <article class="project project-half">
+          <a href="https://github.ranbot.online/" target="_blank" rel="noopener">
+            <img src="./assets/work/github-trending.webp" alt="Screenshot of GitHub Trending" width="1280" height="800" loading="lazy">
             <h3>GitHub Trending</h3>
-            <p>Discover trending GitHub repositories with filtering and export</p>
-            <span class="pc-link">github.ranbot.online</span>
-          </div>
-        </a>
-
-        <a class="project-card" href="https://rss.ranbot.online/" target="_blank" rel="noopener" style="--pc-accent: #F59E0B">
-          <div class="pc-img">
-            <img src="./assets/projects/rss-reader.svg" alt="AI RSS Reader" width="800" height="500" loading="lazy" />
-            <span class="pc-num">10</span>
-            <div class="pc-overlay">
-              <span class="pc-cta">Visit <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </div>
-          </div>
-          <div class="pc-body">
-            <span class="pc-tag">RSS</span>
-            <h3>AI RSS Reader</h3>
-            <p>Modern RSS reader with AI summaries and a daily digest</p>
-            <span class="pc-link">rss.ranbot.online</span>
-          </div>
-        </a>
-
-        <a class="project-card pc-featured" href="https://blog.icmoc.com/" target="_blank" rel="noopener" style="--pc-accent: #3B82F6">
-          <div class="pc-img">
-            <img src="./assets/projects/blog.svg" alt="Encore Shao Blog" width="800" height="760" loading="lazy" />
-            <span class="pc-num">11</span>
-            <div class="pc-overlay">
-              <span class="pc-cta">Visit <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </div>
-          </div>
-          <div class="pc-body">
-            <span class="pc-tag">Blog</span>
-            <h3>Encore Shao Blog</h3>
-            <p>Thoughts on engineering, AI, and shipping software, in English and Chinese</p>
-            <span class="pc-link">blog.icmoc.com</span>
-          </div>
-        </a>
-
-        <a class="project-card" href="https://bookmark.linktr.cn/" target="_blank" rel="noopener" style="--pc-accent: #10B981">
-          <div class="pc-img">
-            <img src="./assets/projects/bookmark-dashboard.svg" alt="Bookmark Dashboard" width="800" height="500" loading="lazy" />
-            <span class="pc-num">12</span>
-            <div class="pc-overlay">
-              <span class="pc-cta">Visit <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </div>
-          </div>
-          <div class="pc-body">
-            <span class="pc-tag">Chrome · AI</span>
+          </a>
+          <p>Discover the repositories rising on GitHub, with filtering and export.</p>
+        </article>
+        <article class="project">
+          <a href="https://bookmark.linktr.cn/" target="_blank" rel="noopener">
+            <img src="./assets/work/bookmark-dashboard.webp" alt="Screenshot of Bookmark Dashboard" width="1280" height="800" loading="lazy">
             <h3>Bookmark Dashboard</h3>
-            <p>Chrome extension that turns the new tab into an AI-powered bookmark manager</p>
-            <span class="pc-link">bookmark.linktr.cn</span>
-          </div>
-        </a>
-
-        <a class="project-card" href="https://viewer.ranbot.online/" target="_blank" rel="noopener" style="--pc-accent: #22D3EE">
-          <div class="pc-img">
-            <img src="./assets/projects/ranboter.svg" alt="RanBOTer" width="800" height="500" loading="lazy" />
-            <span class="pc-num">13</span>
-            <div class="pc-overlay">
-              <span class="pc-cta">Visit <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </div>
-          </div>
-          <div class="pc-body">
-            <span class="pc-tag">Browser · AI</span>
+          </a>
+          <p>Chrome extension that turns the new tab into an AI-powered bookmark manager.</p>
+        </article>
+        <article class="project">
+          <a href="https://viewer.ranbot.online/" target="_blank" rel="noopener">
+            <img src="./assets/work/ranboter.webp" alt="Screenshot of RanBOTer" width="1280" height="800" loading="lazy">
             <h3>RanBOTer</h3>
-            <p>Browser extension that summarizes pages and answers questions about them</p>
-            <span class="pc-link">viewer.ranbot.online</span>
-          </div>
-        </a>
-
-        <a class="project-card" href="https://video.ranbot.online/" target="_blank" rel="noopener" style="--pc-accent: #EF4444">
-          <div class="pc-img">
-            <img src="./assets/projects/recording-studio.svg" alt="Excalidraw Recording Studio" width="800" height="500" loading="lazy" />
-            <span class="pc-num">14</span>
-            <div class="pc-overlay">
-              <span class="pc-cta">Visit <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </div>
-          </div>
-          <div class="pc-body">
-            <span class="pc-tag">Video</span>
+          </a>
+          <p>Browser extension that summarizes pages and answers questions about them.</p>
+        </article>
+        <article class="project">
+          <a href="https://video.ranbot.online/" target="_blank" rel="noopener">
+            <img src="./assets/work/recording-studio.webp" alt="Screenshot of Excalidraw Recording Studio" width="1280" height="800" loading="lazy">
             <h3>Excalidraw Recording Studio</h3>
-            <p>Whiteboard that records, transcribes and exports your walkthroughs</p>
-            <span class="pc-link">video.ranbot.online</span>
-          </div>
-        </a>
-
-        <a class="project-card" href="https://skills.ranbot.online/" target="_blank" rel="noopener" style="--pc-accent: #14B8A6">
-          <div class="pc-img">
-            <img src="./assets/projects/agent-skills.svg" alt="Agent Skills" width="800" height="500" loading="lazy" />
-            <span class="pc-num">15</span>
-            <div class="pc-overlay">
-              <span class="pc-cta">Visit <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </div>
-          </div>
-          <div class="pc-body">
-            <span class="pc-tag">AI Skills</span>
+          </a>
+          <p>Whiteboard that records, transcribes and exports your walkthroughs.</p>
+        </article>
+        <article class="project">
+          <a href="https://data-graph.ranbot.online/" target="_blank" rel="noopener">
+            <img src="./assets/work/data-graph.webp" alt="Screenshot of DataGraph" width="1280" height="800" loading="lazy">
+            <h3>DataGraph</h3>
+          </a>
+          <p>Upload a CSV or Excel file and chat with AI to generate charts.</p>
+        </article>
+        <article class="project">
+          <a href="https://rss.ranbot.online/" target="_blank" rel="noopener">
+            <img src="./assets/work/rss-reader.webp" alt="Screenshot of AI RSS Reader" width="1280" height="800" loading="lazy">
+            <h3>AI RSS Reader</h3>
+          </a>
+          <p>RSS reader with AI summaries and a daily digest.</p>
+        </article>
+        <article class="project">
+          <a href="https://skills.ranbot.online/" target="_blank" rel="noopener">
+            <img src="./assets/work/agent-skills.webp" alt="Screenshot of Agent Skills" width="1280" height="800" loading="lazy">
             <h3>Agent Skills</h3>
-            <p>Curated collection of open source skills for Claude and other AI agents</p>
-            <span class="pc-link">skills.ranbot.online</span>
-          </div>
-        </a>
-
+          </a>
+          <p>Curated collection of open source skills for Claude and other AI agents.</p>
+        </article>
       </div>
-    </section>
 
-    <!-- ─── Contact ───────────────────────────────────── -->
-    <section class="card-section contact-section reveal" id="contact">
-      <div class="contact-inner">
-        <div class="contact-headline">
-          <p class="section-eyebrow">Let's work together</p>
-          <h2 class="section-title">Get in Touch</h2>
-          <p class="contact-tagline">Open to freelance, collaborations, and interesting problems.</p>
-          <a href="mailto:encore.shao@gmail.com" class="btn btn-glow contact-email-btn">
-            <i class="fa-solid fa-envelope"></i> encore.shao@gmail.com
-          </a>
-          <div class="contact-location">
-            <i class="fa-solid fa-location-dot"></i> Shanghai, China
-          </div>
+      <div class="lists">
+        <div>
+          <h2>Open source libraries</h2>
+          <dl>
+          <div><dt><a href="https://github.com/encoreshao/bamboohr-mcp" target="_blank" rel="noopener">bamboohr-mcp</a></dt><dd>MCP server that lets any LLM query BambooHR data in natural language.</dd></div>
+          <div><dt><a href="https://github.com/encoreshao/china_regions" target="_blank" rel="noopener">china_regions</a></dt><dd>Rails engine with province, city and district data for China.</dd></div>
+          <div><dt><a href="https://github.com/encoreshao/encore-skills" target="_blank" rel="noopener">encore-skills</a></dt><dd>Workflow skills for GitLab teams, shared across Claude Code, Cursor and Codex.</dd></div>
+          <div><dt><a href="https://github.com/encoreshao/crunchbase-ruby-library" target="_blank" rel="noopener">crunchbase-ruby-library</a></dt><dd>Ruby client for the Crunchbase API.</dd></div>
+          </dl>
         </div>
-        <div class="contact-links">
-          <a href="https://github.com/encoreshao" target="_blank" rel="noopener" class="contact-link">
-            <i class="fa-brands fa-github"></i><span>GitHub</span>
-          </a>
-          <a href="https://www.linkedin.com/in/encoreshao/" target="_blank" rel="noopener" class="contact-link">
-            <i class="fa-brands fa-linkedin"></i><span>LinkedIn</span>
-          </a>
-          <a href="https://twitter.com/encoreshao" target="_blank" rel="noopener" class="contact-link">
-            <i class="fa-brands fa-x-twitter"></i><span>Twitter / X</span>
-          </a>
-          <a href="https://www.facebook.com/encore.shao" target="_blank" rel="noopener" class="contact-link">
-            <i class="fa-brands fa-facebook"></i><span>Facebook</span>
-          </a>
-          <a href="https://blog.icmoc.com" target="_blank" rel="noopener" class="contact-link">
-            <i class="fa-solid fa-pen-nib"></i><span>Blog</span>
-          </a>
-          <a href="https://chrome.google.com/webstore/detail/imknfkidkilkomeomcidnnjojiilaofb" target="_blank" rel="noopener" class="contact-link">
-            <i class="fa-brands fa-chrome"></i><span>Extension</span>
-          </a>
-          <a href="https://icmoc.com" target="_blank" rel="noopener" class="contact-link">
-            <i class="fa-solid fa-house"></i><span>ICMOC</span>
-          </a>
+        <div>
+          <h2>Client and earlier work</h2>
+          <dl>
+          <div><dt>TrendShop</dt><dd>AI-powered social fashion discovery and shopping platform. <a href="https://blog.icmoc.com/en/06-trendshop" target="_blank" rel="noopener">Read how it was built</a></dd></div>
+          <div><dt>WorkflowPro</dt><dd>Office automation with integrated HR and approval workflows. <a href="https://blog.icmoc.com/en/08-workflowpro" target="_blank" rel="noopener">Read how it was built</a></dd></div>
+          <div><dt>Enterprise Resource Hub</dt><dd>ERP with project and contract management.</dd></div>
+          <div><dt>Enterprise Solutions</dt><dd>Custom web applications for elevator industry clients.</dd></div>
+          <div><dt>API Integration Hub</dt><dd>Social data collection and analysis platform.</dd></div>
+          </dl>
         </div>
       </div>
     </section>
 
-    <footer>
-      <span class="footer-mono">© 2025</span> Encore Shao
-      <span class="footer-divider">/</span>
-      Built in Shanghai
-      <span class="footer-divider">/</span>
-      <a href="https://github.com/encoreshao" target="_blank" rel="noopener">encoreshao</a>
-    </footer>
+    <section class="band" id="writing">
+      <div class="wrap">
+        <h2>Writing</h2>
+        <ol class="posts">
+        <li>
+          <time>Nov 2026</time>
+          <div><h3><a href="https://blog.icmoc.com/en/18-personal-ai-os" target="_blank" rel="noopener">Building a Personal AI Operating System</a></h3><p>It took three tools to get close, and the third one needed something under it that looked a lot like an operating system.</p></div>
+        </li>
+        <li>
+          <time>Oct 2026</time>
+          <div><h3><a href="https://blog.icmoc.com/en/17-ai-tools-directory" target="_blank" rel="noopener">91 AI Tools, One Question: What Should I Try First?</a></h3><p>A site that starts from the task and names one tool to try first.</p></div>
+        </li>
+        <li>
+          <time>Oct 2026</time>
+          <div><h3><a href="https://blog.icmoc.com/en/16-loop-x-engineering" target="_blank" rel="noopener">LoopX: A Quiet Teammate on My Mac That Works the Queue</a></h3><p>A teammate for GitLab issues, inbox and briefings, so attention goes to what needs judgment.</p></div>
+        </li>
+        <li>
+          <time>Jul 2026</time>
+          <div><h3><a href="https://blog.icmoc.com/en/13-encore-skills-gitlab-loop" target="_blank" rel="noopener">encore-skills: Stop Re-Teaching Your AI</a></h3><p>One skills library that talks to Claude Code, Cursor and Codex.</p></div>
+        </li>
+        </ol>
+        <p><a class="more" href="https://blog.icmoc.com/en/" target="_blank" rel="noopener">All articles</a> <a class="more" href="https://blog.icmoc.com/zh/" lang="zh" target="_blank" rel="noopener">中文博客</a></p>
+      </div>
+    </section>
+
+    <section class="wrap about" id="about">
+      <h2>About</h2>
+      <div class="about-text">
+        <p>I'm an open source author with a bias for shipping things that actually get used. I've been shipping software for more than ten years.</p>
+        <p>These days my focus is agentic AI and multi-agent systems, personal AI with persistent memory, developer productivity, MCP and AI infrastructure, and enterprise AI automation.</p>
+        <p>Underneath that is years of Ruby on Rails, Python, Java, PostgreSQL, Redis and Sidekiq, plus data pipelines, iOS and Chrome extensions.</p>
+      </div>
+    </section>
   </main>
 
-  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
-    <i class="fa-solid fa-arrow-up"></i>
-  </button>
+  <footer id="contact">
+    <div class="wrap">
+      <h2>Have something worth building?</h2>
+      <p>I'm open to freelance work, collaborations and interesting problems, from Shanghai or remotely.</p>
+      <a class="mail" href="mailto:encore.shao@gmail.com">encore.shao@gmail.com</a>
+      <ul>
+        <li><a href="https://github.com/encoreshao" target="_blank" rel="noopener me">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/encoreshao/" target="_blank" rel="noopener me">LinkedIn</a></li>
+        <li><a href="https://twitter.com/encoreshao" target="_blank" rel="noopener me">Twitter / X</a></li>
+        <li><a href="https://www.facebook.com/encore.shao" target="_blank" rel="noopener me">Facebook</a></li>
+        <li><a href="https://blog.icmoc.com" target="_blank" rel="noopener me">Blog</a></li>
+        <li><a href="https://chrome.google.com/webstore/detail/imknfkidkilkomeomcidnnjojiilaofb" target="_blank" rel="noopener">Chrome extension</a></li>
+      </ul>
+      <small>© 2026 Encore Shao</small>
+    </div>
+  </footer>
 
   <script>
-    // ── Theme toggle ───────────────────────────────────
     (function () {
-      var btn = document.getElementById('themeToggle');
-      var saved = localStorage.getItem('theme');
-      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      var theme = saved || (prefersDark ? 'dark' : 'light');
-
-      function applyTheme(t) {
-        document.documentElement.setAttribute('data-theme', t);
-        btn.querySelector('i').className = t === 'dark' ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
-        btn.setAttribute('aria-label', t === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
-      }
-
-      applyTheme(theme);
-
+      var root = document.documentElement, btn = document.getElementById('themeToggle');
+      function label() { btn.textContent = root.getAttribute('data-theme') === 'dark' ? 'Day' : 'Night'; }
+      btn.setAttribute('title', 'Switch between day and night');
       btn.addEventListener('click', function () {
-        theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-        localStorage.setItem('theme', theme);
-        applyTheme(theme);
+        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next); localStorage.setItem('theme', next); label();
       });
+      label();
     })();
-
-    // ── Particles ──────────────────────────────────────
-    window.addEventListener('load', function () {
-      if (window.particlesJS) {
-        particlesJS('particles-js', {
-          particles: {
-            number: { value: 45, density: { enable: true, value_area: 800 } },
-            color: { value: '#ffffff' },
-            shape: { type: 'circle' },
-            opacity: { value: 0.25, random: true },
-            size: { value: 2, random: true },
-            line_linked: { enable: true, distance: 160, color: '#4f70e0', opacity: 0.15, width: 1 },
-            move: { enable: true, speed: 0.9, random: true, out_mode: 'out' }
-          },
-          interactivity: {
-            events: { onhover: { enable: true, mode: 'grab' }, resize: true },
-            modes: { grab: { distance: 130, line_linked: { opacity: 0.4 } } }
-          },
-          retina_detect: true
-        });
-      }
-    });
-
-    // ── Typing effect ──────────────────────────────────
-    (function () {
-      var roles = ['AI-Native Builder', 'Engineering Leader', 'Agentic AI & Personal AGI', 'Open Source Author'];
-      var el = document.getElementById('typed-role');
-      var ri = 0, ci = 0, del = false;
-      function tick() {
-        var word = roles[ri];
-        if (!del && ci <= word.length) {
-          el.textContent = word.slice(0, ci++);
-          setTimeout(tick, 85);
-        } else if (!del) {
-          del = true;
-          setTimeout(tick, 1800);
-        } else if (del && ci > 0) {
-          el.textContent = word.slice(0, --ci);
-          setTimeout(tick, 45);
-        } else {
-          del = false;
-          ri = (ri + 1) % roles.length;
-          setTimeout(tick, 300);
-        }
-      }
-      tick();
-    })();
-
-    // ── Mobile nav ─────────────────────────────────────
-    var mToggle = document.querySelector('.mobile-nav-toggle');
-    var mNav = document.getElementById('mobileNav');
-    var mClose = document.getElementById('mobileNavClose');
-    function openNav() { mNav.classList.add('active'); mToggle.setAttribute('aria-expanded','true'); document.body.style.overflow='hidden'; }
-    function closeNav() { mNav.classList.remove('active'); mToggle.setAttribute('aria-expanded','false'); document.body.style.overflow=''; }
-    mToggle.addEventListener('click', openNav);
-    mClose.addEventListener('click', closeNav);
-    mNav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeNav); });
-
-    // ── Nav scroll state ───────────────────────────────
-    var navWrap = document.getElementById('navWrap');
-    window.addEventListener('scroll', function () {
-      navWrap.classList.toggle('scrolled', window.scrollY > 60);
-    }, { passive: true });
-
-    // ── Active nav on scroll ───────────────────────────
-    var sections = document.querySelectorAll('section[id]');
-    var navAs = document.querySelectorAll('.nav-list a');
-    function syncNav() {
-      var y = window.scrollY + 80;
-      var cur = '';
-      sections.forEach(function(s){ if (y >= s.offsetTop) cur = s.id; });
-      navAs.forEach(function(a){
-        a.parentElement.classList.remove('active');
-        if (a.getAttribute('href') === '#' + cur) a.parentElement.classList.add('active');
-      });
-    }
-    window.addEventListener('scroll', syncNav, { passive: true });
-    syncNav();
-
-    // ── Scroll to top ──────────────────────────────────
-    var stBtn = document.getElementById('scrollTop');
-    window.addEventListener('scroll', function(){ stBtn.classList.toggle('visible', window.scrollY > 500); }, { passive: true });
-    stBtn.addEventListener('click', function(){ window.scrollTo({ top: 0, behavior: 'smooth' }); });
-
-    // ── Scroll reveal ──────────────────────────────────
-    var revObserver = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('revealed'); revObserver.unobserve(e.target); } });
-    }, { threshold: 0.08 });
-    document.querySelectorAll('.reveal').forEach(function(el){ revObserver.observe(el); });
-
-    // ── Skill bars ─────────────────────────────────────
-    var barObs = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){ if (e.isIntersecting) { e.target.style.width = e.target.dataset.width; barObs.unobserve(e.target); } });
-    }, { threshold: 0.3 });
-    document.querySelectorAll('.progress-bar').forEach(function(b){ barObs.observe(b); });
   </script>
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=UA-119023934-1"></script>
