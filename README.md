@@ -27,6 +27,7 @@ Encore builds AI-native products, autonomous agent systems, and intelligent work
 | [Agent Skills](https://skills.ranbot.online/) | Searchable collection of open source skills for AI agents |
 | [DataGraph](https://data-graph.ranbot.online/) | Turns CSV and Excel files into charts by chatting with AI |
 | [AI RSS Reader](https://rss.ranbot.online/) | RSS reader with AI summaries and a daily digest |
+| [Happy Game House](https://game.icmoc.com/) | Free browser games in Chinese for kids and families |
 
 ## Running it locally
 

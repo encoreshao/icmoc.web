@@ -24,6 +24,7 @@ This is the personal website of Encore Shao. Long-form writing, in English and C
 - [AI RSS Reader](https://rss.ranbot.online/): RSS reader with AI summaries and a daily digest
 - [RanBOTer](https://viewer.ranbot.online/): browser extension that summarizes pages and answers questions about them
 - [Agent Skills](https://skills.ranbot.online/): curated collection of open source skills for AI agents
+- [Happy Game House](https://game.icmoc.com/): free browser games in Chinese for kids and families ([source](https://github.com/encoreshao/games))
 
 ## Open source libraries
 
